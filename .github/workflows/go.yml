@@ -26,6 +26,8 @@ jobs:
             in_asset: lfs-s3.exe
             out_asset: lfs-s3-windows.exe        # Windows binary
     runs-on: ${{ matrix.os }}
+    env:
+      CGO_ENABLED: "0"
     steps:
     - uses: actions/checkout@v7
     - name: Set up Go
